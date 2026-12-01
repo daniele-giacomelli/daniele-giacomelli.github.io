@@ -40,7 +40,8 @@ const TEXT = {
     examPaperSub: (n, s) => `Quanto hai imparato di ogni argomento, e quante delle ${n} domande dell'esame vale. Con quello che sai oggi ne faresti circa ${s}.`,
     learnedShort: (c, n) => `${c} su ${n}`,
     examWeight: (w) => `${w} domande all'esame`,
-    materials: "Materiali", sheet: "Scheda di confronto", sheetNote: "I concetti che all'esame si confondono, uno accanto all'altro.",
+    materials: "Materiali", sheet: "Scheda di confronto", sheetNote: "I concetti che all'esame si confondono, uno accanto all'altro, con figure.",
+    glossary: "Glossario", glossaryNote: "Tutti i termini del corso, una riga ciascuno.",
     onlyTopics: (list) => `Solo: ${list}`,
     simulate: "Simula un test",
     simulateSub: "I test A e B dell'anno scorso, interi, come all'esame.",
@@ -98,7 +99,8 @@ const TEXT = {
     examPaperSub: (n, s) => `How much of each topic you have learned, and how many of the ${n} exam questions it is worth. With what you know today you would get about ${s}.`,
     learnedShort: (c, n) => `${c} of ${n}`,
     examWeight: (w) => `${w} exam questions`,
-    materials: "Materials", sheet: "Comparison sheet", sheetNote: "The concepts that are easy to mix up in the exam, side by side.",
+    materials: "Materials", sheet: "Comparison sheet", sheetNote: "The concepts that are easy to mix up in the exam, side by side, with figures.",
+    glossary: "Glossary", glossaryNote: "Every term of the course, one line each.",
     onlyTopics: (list) => `Only: ${list}`,
     simulate: "Simulate a test",
     simulateSub: "Last year's Test A and B, whole, as on exam day.",
@@ -304,6 +306,7 @@ function home() {
     <section class="panel materials" aria-labelledby="materials-title">
       <h2 class="panel-title" id="materials-title">${T.materials}</h2>
       <p><a href="confronti/">${T.sheet}</a><br><span class="panel-sub">${T.sheetNote}</span></p>
+      <p><a href="glossario/">${T.glossary}</a><br><span class="panel-sub">${T.glossaryNote}</span></p>
     </section>
     </div>
     <section class="panel test" aria-labelledby="test-title">

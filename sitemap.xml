@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Le pagine del sito per i motori di ricerca. Portfolio italiano e inglese si dichiarano a vicenda come
-     traduzioni (hreflang); gli appunti hanno un solo indirizzo, la lingua si cambia sulla pagina.
-     Aggiungendo un modulo agli appunti, aggiungi qui il suo indirizzo. -->
+<!-- Site pages for search engines. The Italian and English portfolio declare each other as translations
+     (hreflang); notes pages have one URL and switch language on the page. Add new notes pages here. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://daniele-giacomelli.github.io/</loc>
@@ -27,6 +26,10 @@
   </url>
   <url>
     <loc>https://daniele-giacomelli.github.io/appunti/onc0251/a/confronti/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://daniele-giacomelli.github.io/appunti/onc0251/a/glossario/</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
 </urlset>

@@ -1334,6 +1334,21 @@ a:not([class]):not([download]), .lang-switch a, .lang-switch button, .link {
 .mnemo h3 { margin: 0 0 6px; font-size: 0.9375rem; }
 .mnemo ul { margin: 0; padding-left: 1.2em; }
 .mnemo li { margin: 0 0 4px; }
+/* Glossary */
+.gloss-search { margin: 20px 0 0; max-width: 520px; }
+.gloss-search label { display: block; margin: 0 0 6px; font-size: 0.875rem; color: var(--subtle); }
+.gloss-search input { width: 100%; padding: 10px 12px; font: inherit; color: var(--ink); background: var(--surface); border: 1.5px solid var(--border); }
+.gloss-search input:focus-visible { outline: 2px solid var(--tint); outline-offset: 2px; }
+.gloss-count { min-height: 1.4em; margin: 6px 0 0; font-size: 0.8125rem; color: var(--subtle); }
+.glossary { margin: 0; background: var(--surface); border: 1.5px solid var(--border); box-shadow: 6px 6px 0 var(--drop); }
+.gloss-item { display: grid; grid-template-columns: minmax(160px, 1fr) 2.4fr; gap: 4px 20px; padding: 10px 16px; border-top: 1px solid var(--rule); }
+.gloss-item:first-child { border-top: 0; }
+.gloss-item dt { font-weight: 600; font-size: 0.9375rem; }
+.gloss-it { display: block; font-weight: 400; font-size: 0.8125rem; color: var(--subtle); }
+.gloss-item dd { margin: 0; font-size: 0.9375rem; line-height: 1.5; }
+.gloss-not { display: block; margin-top: 4px; font-size: 0.875rem; color: var(--subtle); }
+.gloss-not b { font-weight: 600; color: var(--bad); }
+@media (max-width: 560px) { .gloss-item { grid-template-columns: 1fr; } }
 
 @media (max-width: 900px) {
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
